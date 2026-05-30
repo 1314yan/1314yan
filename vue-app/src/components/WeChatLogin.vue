@@ -85,7 +85,7 @@ function switchMode(mode) {
             v-model="phone"
             type="tel"
             maxlength="11"
-            placeholder="请输入手机号"
+            placeholder="请输入手机号xxxx"
             class="login-input"
           />
           <div v-if="phone && !phoneValid" class="input-error-icon">
